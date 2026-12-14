@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 424｜Clear Haze Window: keeps the photograph above and turns the lower half into a cool-white Y2K web editorial poster. A square window with corner marks holds the recognisable subject; a local object becomes a pixel grid, while borderless airbrushed haze, fine vector lines and a tilted elliptical orbit with stars use one saturated spot colour from the photograph. A large italic title spans the design, paired with an outlined English word; stepped dates, a capsule timeline, archive number and exhibition caption balance the layout, with the pixel grid and reversed text block answering diagonally. The high-key, high-contrast arrangement leaves a soft-haze opening at its centre. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-424 or asks for a monochrome Y2K editorial poster, floating square window, soft haze, pixel grid or orbit line from a photo.",
+  "short_description": "清雾方窗：把照片主体放进单色柔雾小窗与轻盈轨道线构成的编辑海报",
+  "zh-CN": {
+    "name": "清雾方窗",
+    "tagline": "照片主体浮在单色柔雾方窗中，轨道线与像素方格点出轻盈节奏。",
+    "look": "上半保留原照片的真实摄影质感，下半铺冷白底色，用照片中取出的单一饱和色做专色平涂、柔雾和细线。主体被裁进带角标的方形小窗，局部物件化成方格像素；无边的雾气托起小窗，斜椭圆轨道带着星点穿过画面。下半图文排得紧凑，斜体大标题横跨上方，旁边配空心英文词，阶梯日期与胶囊时间轴左右平衡，方格和反白字块对角呼应，中心留出雾气空域。小字像票面展签，写档案编号和简短注释；文字可用不同语言，中文使用简体字。",
+    "traits": [
+      "冷白底与单色专色",
+      "柔雾方形小窗",
+      "斜椭圆星点轨道",
+      "像素方格与反白字块",
+      "Y2K编辑式文字"
+    ],
+    "good": [
+      "主体明确的风景：雪湖、蓝天和一朵云",
+      "轮廓清楚的单件物品：饮料杯、白碗或自行车",
+      "姿态醒目的单个人或动物：举杯的手、抬头的狗"
+    ],
+    "poor": [
+      "主体难以辨认或没有可裁切重点的照片",
+      "需要完整保留细节、文字或复杂场景的照片",
+      "要求多种饱和色或写实下半画面的需求"
+    ]
+  },
+  "en": {
+    "name": "Clear Haze Window",
+    "tagline": "A photo subject floats in a soft monochrome window, crossed by a light orbit line.",
+    "look": "The upper half keeps the photograph's true look. Below, a cool white ground carries flat spot colour, soft airbrushed haze and fine lines in one saturated hue taken from the photo. The subject is cropped into a square window with corner marks; a local object becomes a pixel grid, and a tilted elliptical orbit with stars passes through the haze. The lower half is densely arranged: a large italic title spans the top beside an outlined English word, while stepped dates and a capsule timeline balance the sides. The pixel grid and reversed text block answer each other diagonally, leaving an open field of haze at the centre. Small archive numbers and exhibition-label captions complete the design; text may use any language, with Chinese in simplified characters.",
+    "traits": [
+      "Cool white and single spot colour",
+      "Soft-haze square window",
+      "Tilted orbit with stars",
+      "Pixel grid and reversed block",
+      "Y2K editorial lettering"
+    ],
+    "good": [
+      "Clear landscapes such as a snowy lake, blue sky or single cloud",
+      "Distinct objects such as a drink cup, white bowl or bicycle",
+      "A single person or animal in a readable pose, such as a raised hand or looking-up dog"
+    ],
+    "poor": [
+      "Photos without a clear subject to crop into the window",
+      "Requests to preserve every detail, sign or complex scene",
+      "Requests for several saturated colours or a realistic lower half"
+    ]
+  },
+  "ja": {
+    "name": "淡霧の窓",
+    "tagline": "写真の主役を淡い単色の窓に浮かべ、軽やかな軌道線を重ねます。",
+    "look": "上半分には写真本来の写実的な印象が残ります。下半分は冷たい白を地に、写真から選んだ鮮やかな一色で平塗りや柔らかな霧、細い線を描きます。主役は隅の目印が付いた正方形の窓に切り取られ、部分的な物はピクセルの格子になり、星を伴う傾いた楕円の軌道が霧の中を通ります。下半分には斜体の大見出しと縁取りの英単語を並べ、段状の日付とカプセル形の時間軸を左右に配します。ピクセル格子と白抜きの文字ブロックが斜めに呼応し、中央には霧の余白が残ります。小さな記録番号と展示ラベル風の説明が入り、文字の言語は自由で、中国語は簡体字です。",
+    "traits": [
+      "冷たい白と単色",
+      "柔らかな霧の正方形窓",
+      "星を伴う楕円軌道",
+      "ピクセル格子と白抜き文字",
+      "Y2K風の編集文字"
+    ],
+    "good": [
+      "雪湖や青空、ひとつの雲など主役の明確な風景",
+      "飲み物のカップ、白い器、自転車など形の分かりやすい物",
+      "手を上げた人や見上げる犬など、姿勢が伝わる一人や一匹"
+    ],
+    "poor": [
+      "窓に切り取る主役がはっきりしない写真",
+      "細部や看板、複雑な場面をすべて残したい場合",
+      "鮮やかな色を複数使う、または下半分を写実的にしたい場合"
+    ]
+  },
+  "ko": {
+    "name": "안개창",
+    "tagline": "사진 속 주제를 부드러운 단색 창에 띄우고 가벼운 궤도선을 겹칩니다.",
+    "look": "위쪽 절반에는 사진의 사실적인 느낌이 그대로 남습니다. 아래쪽은 차가운 흰 바탕에 사진에서 가져온 선명한 한 가지 색으로 평면색, 부드러운 안개와 가는 선을 표현합니다. 주제는 모서리 표시가 있는 정사각형 창에 잘려 들어가고, 일부 물체는 픽셀 격자로 바뀌며, 별이 붙은 기울어진 타원 궤도선이 안개를 가로지릅니다. 아래쪽에는 큰 이탤릭 제목과 속이 빈 영문 단어를 나란히 두고, 계단식 날짜와 캡슐형 시간선을 양쪽에 배치합니다. 픽셀 격자와 반전된 글자 블록이 대각선으로 호응하고 중앙에는 안개 여백이 남습니다. 작은 기록 번호와 전시 라벨 같은 설명이 들어가며, 문자는 여러 언어로 쓸 수 있고 중국어는 간체자입니다.",
+    "traits": [
+      "차가운 흰색과 단색 포인트",
+      "부드러운 안개 정사각 창",
+      "별이 있는 타원 궤도선",
+      "픽셀 격자와 반전 글자",
+      "Y2K 편집 타이포그래피"
+    ],
+    "good": [
+      "눈 덮인 호수나 푸른 하늘, 구름 하나처럼 주제가 분명한 풍경",
+      "음료 컵, 흰 그릇, 자전거처럼 형태가 뚜렷한 물건",
+      "손을 든 사람이나 올려다보는 개처럼 자세가 읽히는 한 사람 또는 동물"
+    ],
+    "poor": [
+      "창에 담을 중심 주제가 분명하지 않은 사진",
+      "세부와 간판, 복잡한 장면을 모두 보존하려는 경우",
+      "선명한 색을 여러 개 쓰거나 아래쪽도 사실적으로 표현하려는 경우"
+    ]
+  },
+  "ar": {
+    "name": "نافذة الضباب",
+    "tagline": "يطفو موضوع الصورة داخل نافذة أحادية اللون تحيط بها هالة وخط مداري خفيف.",
+    "look": "يحافظ النصف العلوي على المظهر الفوتوغرافي للصورة. أما النصف السفلي فتغطيه أرضية بيضاء باردة، مع لون موضعي مشبع واحد مستمد من الصورة، وضباب ناعم وخطوط دقيقة. يُقص الموضوع داخل نافذة مربعة ذات علامات عند الزوايا، ويتحول جزء من غرض إلى شبكة بكسلات، فيما يعبر الضباب مدار إهليلجي مائل تتناثر عليه النجوم. يمتد عنوان كبير مائل بمحاذاة كلمة إنجليزية مجوفة، وتتوازن الجهتان بتواريخ متدرجة ومحور زمني على هيئة كبسولة. تتقابل شبكة البكسلات وكتلة النص المعكوسة قطرياً، مع مساحة ضبابية مفتوحة في الوسط. وتكتمل الصورة بأرقام أرشيفية صغيرة وتعليق شبيه ببطاقات المعارض؛ ويمكن أن يكون النص بأي لغة، أما الصينية فتُكتب بحروفها المبسطة.",
+    "traits": [
+      "أبيض بارد ولون موضعي واحد",
+      "نافذة مربعة بهالة ضبابية",
+      "مدار مائل تتخلله نجوم",
+      "شبكة بكسلات وكتلة نص معكوسة",
+      "حروف تحريرية بطابع Y2K"
+    ],
+    "good": [
+      "مناظر واضحة مثل بحيرة ثلجية أو سماء زرقاء أو غيمة منفردة",
+      "أغراض محددة الشكل مثل كوب مشروب أو وعاء أبيض أو دراجة",
+      "شخص واحد أو حيوان في وضعية واضحة، مثل يد مرفوعة أو كلب ينظر إلى أعلى"
+    ],
+    "poor": [
+      "صور لا يظهر فيها موضوع واضح يمكن قصه داخل النافذة",
+      "طلب الحفاظ على كل التفاصيل أو اللافتات أو المشاهد المعقدة",
+      "طلب ألوان مشبعة متعددة أو نصف سفلي واقعي"
+    ]
+  }
+}
