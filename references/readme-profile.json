@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 424｜Clear Haze Window: keeps the photograph above and turns the lower half into a cool-white Y2K web editorial poster. A square window with corner marks holds the recognisable subject; a local object becomes a pixel grid, while borderless airbrushed haze, fine vector lines and a tilted elliptical orbit with stars use one saturated spot colour from the photograph. A large italic title spans the design, paired with an outlined English word; stepped dates, a capsule timeline, archive number and exhibition caption balance the layout, with the pixel grid and reversed text block answering diagonally. The high-key, high-contrast arrangement leaves a soft-haze opening at its centre. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-424 or asks for a monochrome Y2K editorial poster, floating square window, soft haze, pixel grid or orbit line from a photo.",
-  "short_description": "清雾方窗：把照片主体放进单色柔雾小窗与轻盈轨道线构成的编辑海报",
+  "short_description": "电脑小窗口·喷枪柔雾·电子行程单：把照片主体放进单色柔雾小窗与轻盈轨道线构成的编辑海报",
   "zh-CN": {
-    "name": "清雾方窗",
+    "name": "电脑小窗口·喷枪柔雾·电子行程单",
+    "old_name": "清雾方窗",
+    "open": "彩色照片被抽干成一种颜色，塞进带关闭按钮的电脑小窗，旁边还一本正经地排着时刻表。",
+    "points": [
+      {
+        "title": "不印色照样画出双黄线",
+        "text": "盘山公路那张，原图里明黄的双黄线，到了只有一种翠绿的下半张，干脆留白不印色，只把路面印成绿的。两条白线照样并排拐弯，少一种颜色也把车道分得明明白白，单色同样够用。",
+        "sample": "sample-04.png"
+      },
+      {
+        "title": "鼠标刚戳糊了半只车轮",
+        "text": "墨绿自行车那张，车架和后轮清楚得很，偏偏前轮右下角打成像素格，下方还悬着只鼠标箭头。真车撞上像素格，像刚被鼠标点糊了一块，可车架和半圈前轮都在，照样一眼认得出是单车。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "定死一个取舍和一个位置：颜色只留原图一种高饱和专色，其余全舍；小窗居中，外围扫一圈喷枪柔雾，大斜体字压顶。单色把碎部件捆成一体，柔雾托住硬框，信息再满也不散。",
+    "trick_prompt": "冷白底Y2K单色网页风，只取原图一种饱和专色。主体进居中电脑小窗，局部打成像素格，外围扫喷枪柔雾，细星轨穿窗，顶部压斜体大字配空心英文。",
+    "when": "带一种鲜明主色、有出行记录感的照片：蓝天玻璃窗、盘山公路、墙边单车、结冰湖面。",
     "tagline": "照片主体浮在单色柔雾方窗中，轨道线与像素方格点出轻盈节奏。",
     "look": "上半保留原照片的真实摄影质感，下半铺冷白底色，用照片中取出的单一饱和色做专色平涂、柔雾和细线。主体被裁进带角标的方形小窗，局部物件化成方格像素；无边的雾气托起小窗，斜椭圆轨道带着星点穿过画面。下半图文排得紧凑，斜体大标题横跨上方，旁边配空心英文词，阶梯日期与胶囊时间轴左右平衡，方格和反白字块对角呼应，中心留出雾气空域。小字像票面展签，写档案编号和简短注释；文字可用不同语言，中文使用简体字。",
     "traits": [
